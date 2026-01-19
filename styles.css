@@ -1,0 +1,149 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #E6F3FF;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+#Titulo-patos {
+  color: #8B4513;
+  text-align: center;
+  text-shadow: 1px 1px 2px #FFD700;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.Descripcion {
+  color: #5D4033;
+  font-size: 16px;
+  text-align: center;
+  max-width: 600px;
+  margin: 10px auto;
+  padding: 0 15px;
+}
+
+img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 8px;
+  border: 2px solid #FFB74D;
+}
+
+.card {
+  background-color: #FFF8E1;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 8px;
+  border: 2px solid #FFB74D;
+  box-shadow: 0 4px 8px rgba(139, 69, 19, 0.2);
+}
+
+ul {
+  list-style-type: square;
+  color: #5D4033;
+  display: inline-block;
+  text-align: left;
+  margin: 10px auto;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+  color: #5D4033;
+}
+
+h2 {
+  color: #8B4513;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #FF9800;
+  color: #FFF;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 5px;
+  border: 1px solid #F57C00;
+  margin: 5px;
+}
+
+.boton:hover {
+  background-color: #FFB74D;
+  color: #5D4033;
+  transform: translateY(-2px);
+}
+
+p {
+  max-width: 600px;
+  margin: 10px auto;
+  padding: 0 15px;
+  color: #5D4033;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-color: #5D4033;
+    color: #FFF8E1;
+  }
+  
+  #Titulo-patos {
+    color: #FFD700;
+    text-shadow: 1px 1px 2px #8B4513;
+  }
+  
+  .Descripcion {
+    color: #FFECB3;
+  }
+  
+  img {
+    border: 2px solid #8B4513;
+    filter: brightness(1.1) contrast(1.1);
+  }
+  
+  .card {
+    background-color: #8B4513;
+    border: 2px solid #FF9800;
+    box-shadow: 0 4px 8px rgba(255, 184, 77, 0.3);
+    color: #FFF8E1;
+  }
+  
+  ul {
+    color: #FFECB3;
+  }
+  
+  li {
+    color: #FFECB3;
+  }
+  
+  h2 {
+    color: #FFB74D;
+  }
+  
+  .boton {
+    background-color: #5D4033;
+    color: #FFB74D;
+    border: 1px solid #FF9800;
+  }
+  
+  .boton:hover {
+    background-color: #6D4C41;
+    color: #FFD700;
+  }
+  
+  p {
+    color: #FFECB3;
+  }
+  
+  a:not(.boton) {
+    color: #FFB74D;
+  }
+}
